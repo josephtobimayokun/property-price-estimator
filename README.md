@@ -48,7 +48,7 @@ The model converges cleanly with train and validation loss tracking closely, con
 
 ## Overview
 
-NaijaHomes ML is a full-stack machine learning application that predicts property market prices across Nigeria. Given property attributes such as type, location, bedrooms, bathrooms, toilets, and parking, the model returns an estimated market value with a low/best/high confidence range.
+Property price estimator is a full-stack machine learning application that predicts property market prices across Nigeria. Given property attributes such as type, location, bedrooms, bathrooms, toilets, and parking, the model returns an estimated market value with a low/best/high confidence range.
 
 Built as part of Microlink's mission to deliver AI-powered tools for African markets.
 
