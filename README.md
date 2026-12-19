@@ -1,4 +1,4 @@
-![Status](https://img.shields.io/badge/Status-Live-brightgreen)
+the![Status](https://img.shields.io/badge/Status-Live-brightgreen)
 
  
 
@@ -139,6 +139,5 @@ npm run dev
 
 ## Author
 
-**Joseph Tobi Mayokun**  
-Founder, Microlink | ML Engineer  
+**Joseph Tobi Mayokun**   
 [GitHub](https://github.com/josephtobimayokun) · [LinkedIn](https://linkedin.com/in/joseph-tobi-063576361)
